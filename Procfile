@@ -1,1 +1,1 @@
-worker: python server.py
+web: python ws_server.py
